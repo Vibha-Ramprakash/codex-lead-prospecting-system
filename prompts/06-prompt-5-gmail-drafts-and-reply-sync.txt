@@ -1,0 +1,27 @@
+Add the Gmail workflow in Section 10 using the user's authenticated
+Codex connector. First verify tools in the CLI environment used by
+this server. Do not copy access tokens into the source or browser.
+
+Create exactly one unsent first-message draft for the selected prospect
+and opening. Preserve the subject/body. Omit To when unknown.
+Persist a pending link before the remote operation, then store the real
+draft, message and thread IDs returned by Gmail.
+
+Do not send mail. Do not overwrite an existing linked Gmail draft.
+On uncertain failure, pause automatic retry and tell the user to inspect
+Gmail Drafts rather than risk creating duplicates.
+
+Add optional automatic drafting after writer runs: opening A, eligible
+unlinked prospects only. Exclude rejected, excluded, already contacted,
+replied, qualified, meeting and opted-out records. Conditional follow-ups
+remain local for review, rather than being queued automatically.
+
+Add Sync Gmail & analyze. Read only linked thread IDs. Require exactly
+one matching result per requested thread. Draft-only and unreadable
+threads must not become sends. Incoming replies require evidence after
+an outgoing send. Flag automation/bounces; do not count them as qualified.
+Preserve manual qualified/meeting/opt-out decisions and never downgrade
+a known reply because an older sent message was returned.
+
+Sync before an analyst run. Do not describe this as continuous monitoring.
+Verify a real unsent draft and a read-only sync without contacting anyone.

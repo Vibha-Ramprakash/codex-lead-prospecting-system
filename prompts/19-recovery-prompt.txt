@@ -1,0 +1,8 @@
+Diagnose the failing stage in this Prospecting Desk without resetting
+my business data. Read the relevant source, current job error and only
+the necessary local output. Keep private mail contents out of the report.
+
+Check executable path, sign-in, connector availability, payload validation
+and saved state as relevant. If a Gmail draft attempt is uncertain, do
+not retry creation until the existing remote draft has been checked.
+Fix the smallest cause, preserve existing IDs, and verify that stage.

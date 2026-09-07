@@ -1,0 +1,11 @@
+Add a clearly labeled Demo results switch to Learning loop.
+The example is 40 contacts, 10 replies and 5 qualified conversations.
+Audience A: 20 contacts, 7 replies, 4 qualified conversations.
+Audience B: 20 contacts, 3 replies, 1 qualified conversation.
+Show the actual denominators and 35% / 15% reply rates.
+
+Store only the display preference in browser localStorage.
+Never insert these figures into data/state.json, Gmail, exported real
+outcomes or model prompts. Keep live research and drafting functional.
+Switching the toggle off must immediately show real saved results.
+Make the sample analyst explanation explicitly illustrative too.

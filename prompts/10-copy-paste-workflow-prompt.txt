@@ -1,0 +1,20 @@
+Act as my Prospect Researcher.
+Read the saved business brief, buyer profile, exclusions, previous
+prospects, decisions and current audience experiment.
+
+For this run, use [saved source packet / live public web research].
+Find company-level prospects in the selected market. Record:
+company, site, sector, fit, signal, signal date, exact source URL,
+evidence, why it fits, buyer role, unknowns and audience assignment.
+
+Keep facts separate from inference. A strong company fit is not a
+qualified opportunity. Do not invent a contact name or email.
+Only add a named contact when you can verify the current site-level
+role from a primary source and include that source.
+
+For an active audience test, aim for three fitting sites per group.
+Leave a prospect unassigned if neither definition is supported.
+Preserve existing contacted records and their original assignments.
+Flag ambiguous duplicates rather than merging different sites blindly.
+
+Save the prospects and research notes for the writer.

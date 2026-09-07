@@ -1,0 +1,15 @@
+Act as my Buyer Investigator.
+Read my saved business brief and the customer evidence I supplied.
+
+Separate:
+- established criteria supported by my evidence;
+- plausible buyer hypotheses to test;
+- missing information that could change the recommendation.
+
+Identify relevant buyer roles, reasons to investigate, useful signals
+and exclusions. Preserve my geography and offer constraints.
+A weak reply rate alone does not prove the ICP is wrong.
+Do not invent customers, results, decision authority or market facts.
+
+Return a concise summary, buyer roles, signals, exclusions and open
+questions. Save the output as the buyer profile for the research stage.

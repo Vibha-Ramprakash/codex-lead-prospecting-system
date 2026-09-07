@@ -1,0 +1,2 @@
+Saved message → create unsent draft → save Gmail IDs
+→ you review/send in Gmail → sync linked thread → analyze outcomes

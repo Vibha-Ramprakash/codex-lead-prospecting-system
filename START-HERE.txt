@@ -1,0 +1,10 @@
+FOUR-SKILL PROSPECTING TEAM
+
+Open SALES-build-guide.html for the illustrated guide and copy buttons.
+Use SALES-build-guide.md for Notion or Markdown editing.
+The PNG in assets/ is ready for the closing shot; the SVG is editable.
+The prompts/ folder contains individual copy-paste prompts.
+Open dashboard-source/ in Codex to run or customize the original app.
+Read guide Section 3 before launching.
+
+This source copy contains no saved Gmail links, mailbox content or private runtime records.

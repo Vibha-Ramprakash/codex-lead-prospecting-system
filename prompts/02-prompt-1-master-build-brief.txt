@@ -1,0 +1,42 @@
+Build me the Prospecting Desk shown in the attached source and schematic.
+Use the attached dashboard-source folder as the source of truth for the
+exact layout and existing behaviors. Work in a new local project folder.
+
+This is a private, single-user B2B prospecting tool. Its four workflows are:
+1. Buyer Investigator
+2. Prospect Researcher
+3. Outreach Writer
+4. Sales Analyst
+
+Build five views: Your desk, Buyer profile, Prospect queue,
+Outreach studio, and Learning loop. Every control must work.
+
+Use a Node standard-library HTTP server, native ES modules and vanilla
+HTML/CSS/JavaScript. Keep model and connector calls server-side. Persist
+real state in data/state.json. Start on 127.0.0.1:4317. Do not deploy it
+publicly. Use CODEX_BIN for the CLI path when supplied.
+
+Run Astra through authenticated Codex CLI, with JSON event output and a
+schema-constrained final response. Validate the decoded output before
+changing business state. No fake successful runs or invented tool results.
+
+Use warm ivory #fcfaf4, paper #fffefa, espresso #3a2a22,
+berry #a8174a, plum sidebar #2b171d, olive #496537,
+and soft borders #e6d8c5. Use the supplied CSS for exact reproduction.
+Use compact type, a clear sidebar, searchable tables, editable text,
+visible sources and a four-stage strip. Put the working queue first.
+Adapt gracefully to mobile; keep wide tables inside a scroll container.
+
+Save the business brief, generated profile, source records, prospects,
+review decisions, drafts, Gmail IDs, outcomes, experiment assignments,
+analysis and run metadata. On a new run, construct the input from the
+relevant saved fields. Do not rely on remembering an old chat.
+
+Support research from saved sources and a separate live web option.
+Support two audience hypotheses, two message openings, real unsent
+Gmail drafts, linked-thread sync and an isolated demo-results toggle.
+Do not confuse audience A/B with message A/B.
+
+Implement in stages: persistence and interface; model workflows;
+research experiments; Gmail; then verification. Preserve working results
+when one stage fails. Show me how to run it and what remains unverified.

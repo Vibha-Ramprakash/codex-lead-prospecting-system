@@ -1,0 +1,14 @@
+Help me prepare to run the attached Prospecting Desk locally.
+
+Inspect its package.json, server.mjs, engine.mjs and gmail.mjs first.
+Check Node, the installed Codex CLI executable, saved sign-in and access
+ to gpt-6-astra. Keep the requested model unless it is unavailable;
+if unavailable, tell me and let me choose a supported alternative.
+
+Check whether the connected Gmail tools are callable from the SAME CLI
+context the app uses. A connector being visible in this chat is not enough.
+Use a read-only check. Do not create or send an email during this check.
+
+Report: ready, needs setup, or unavailable for each dependency.
+Use normal sign-in/connector flows. Do not copy credentials into this folder.
+Help me fix local paths and launch the app after the checks.

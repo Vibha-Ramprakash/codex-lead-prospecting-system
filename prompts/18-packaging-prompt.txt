@@ -1,0 +1,22 @@
+Use the existing engine.mjs workflows to create four project-local Codex
+skills using the installed skill-creator workflow:
+- buyer-investigator
+- prospect-researcher
+- outreach-writer
+- sales-analyst
+
+Put each in .agents/skills/<name>/SKILL.md with valid name and description.
+Define its trigger, inputs, method, output contract, evidence rules and
+handoff. Keep the exact runtime prompts as references rather than
+maintaining an unrelated second copy of business logic.
+
+Tell each skill how to access this app's saved state through its existing
+API or a deliberately implemented adapter. Do not edit the running
+server's state.json directly, since that can conflict with server writes.
+
+Distinguish a skill invoked in Codex from a dashboard button that calls
+engine.mjs. Do not claim the dashboard automatically discovers and runs
+new skill files unless you implement and test that routing.
+
+Test activation and outputs with a small nonprivate fixture. Explain
+how to invoke each skill and what access it requires.

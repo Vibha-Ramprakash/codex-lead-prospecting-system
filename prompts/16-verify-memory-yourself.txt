@@ -1,0 +1,5 @@
+Show me which saved fields this run receives, without exposing private
+mail contents. Update a harmless business-brief phrase, save it, reload
+the app and run Buyer Investigator. Confirm the updated field appears
+in its input. Show where the validated result is written. Explain which
+saved fields are intentionally not included in the next prompt.

@@ -1,0 +1,17 @@
+{
+  ".gitignore": "71792063250b174bc777570782f5bedb2c57ea0ff693d43e92a13586bf31c767",
+  "README.md": "46b76d1dfd05dee382e8f8a131818fa4a6096728569283e0636d43382d9e51e8",
+  "Start Prospecting Desk.command": "c0beafab7206f20dc1fd05d3c52dec7959c585b28f1a4e4223f600c814f0c555",
+  "engine.mjs": "b85cdea8ee7128809835dc8f8352dc5e216c01002be75cd66f7f39757797ea60",
+  "gmail.mjs": "253e6549914011caa8a356ad2b2ee6776fa0b688fe07c0710a4978003a973640",
+  "package.json": "e2df528f3a4cf5ab67e42fc914a0ad6eb301b137b34c4d7b3dd57626eb1fcd9e",
+  "public/app.js": "41337652ffe1c5487cbd8653b8e2f581d50f9ff0e8b69e7f3287d0d25547387f",
+  "public/index.html": "a1e0282a9b5be513a264e0519a8ffa97e6eefa0bd3d3de34732fde15a5cbadb9",
+  "public/style.css": "4cca649eecd8ce6e9214043e409d68b9bd9770ed5ae5494eb82a4e4c3dfd8f91",
+  "seed.mjs": "3feecb7dce57104762c7ee05bc55782a63104b3324cfa19a05beb0b9fef8bc51",
+  "server.mjs": "aeff1cfcb8ed11163a539642c19d448c2a93dbc1fbdaaa153a39d04097a6ca58",
+  "tests/engine.test.mjs": "e60923b63c3a3028a83d4bc05820acf87998786029cfbf7570de7d7dd11c14c3",
+  "tests/fake-codex.mjs": "53fb296b0abeda6b2adda64bb363c286315b02cb2e1fe72884cf312c4fa3d7d9",
+  "tests/gmail.test.mjs": "b4271688b60e7f4554027e3e388bd68f1b1cf2e8c7da9a56e4434949bde1a23f",
+  "tests/server.test.mjs": "e7fa1d4e4cc7a981f054de9b576d32a98c1deeccf87050c30bd8d97518edcff2"
+}

@@ -1,0 +1,16 @@
+Implement the four workflow contracts in Sections 5–8 of the guide.
+Use engine.mjs as the exact instruction/validation reference when supplied.
+
+Keep the specialist instructions separate from the orchestration code.
+For the current schema wrapper, require an outer object with a payload
+string containing the inner JSON result. Parse and validate both layers.
+Show a useful error when required fields are missing.
+
+Run all four stages sequentially. Save each result before starting the
+next stage. Only the live-research branch may use public web search.
+Gmail operations belong to their own narrowly scoped connector branch.
+Do not give every workflow unrestricted inbox access.
+
+Demonstrate buyer profile → source-backed prospects → usable outreach
+→ analyst recommendation. With zero outcomes, explain what to test;
+do not manufacture a result.

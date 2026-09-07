@@ -1,0 +1,23 @@
+Implement the shared state and workflow handoffs for this dashboard.
+Read the existing source before changing it.
+
+Use a single server-owned state file with queued atomic writes.
+Validate requests on a cloned next-state before committing them.
+Keep stable prospect IDs when re-research identifies the same company
+and site. Preserve decisions, drafts, Gmail links and outcomes.
+If site identity is ambiguous, flag a possible duplicate for review.
+
+Keep one model/connector job active at a time. Show progress, completion,
+errors and cancellation. Hold the job lock until the process exits.
+Preserve last good outputs if a response is malformed or a run fails.
+
+Save each stage's validated output under data/<step>-latest.json,
+retain raw model outputs under runtime/, and record run ID, timestamp,
+model, profile revision and source count.
+
+The next stage should receive the saved brief, profile, sources,
+prospects, decisions, actual outcomes and active experiment as relevant.
+Keep model reasoning separate from the business record. Do not claim
+that every previous chat message is stored or replayed.
+
+Add an export action and demonstrate save → reload → same record.

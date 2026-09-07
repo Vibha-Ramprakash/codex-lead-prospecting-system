@@ -1,0 +1,6 @@
+Add a proposed-next-brief review to Sales Analyst. Keep the current brief
+and the proposed changes side by side. Apply changes only when I click
+Accept changes. Save the prior brief, the accepted diff, timestamp and
+new profile revision. Then use the accepted brief in future runs.
+Do not treat a recommendation or a Gmail reply as automatic approval.
+Test accept, reject and unchanged-brief cases.

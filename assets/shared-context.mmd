@@ -1,0 +1,11 @@
+flowchart LR
+ B[Buyer Investigator] --> R[Prospect Researcher]
+ R --> W[Outreach Writer]
+ W --> A[Sales Analyst]
+ M[(Shared saved workspace)] <--> B
+ M <--> R
+ M <--> W
+ M <--> A
+ A --> H[Review next test]
+ H --> U[Update approved business brief]
+ U --> M

@@ -1,0 +1,6 @@
+Check the Gmail connector for this local dashboard using the same
+Codex CLI configuration the Node server uses. Start read-only.
+After it succeeds, use the draft I select to create exactly one unsent
+Gmail draft. Preserve its text and omit To if I have not supplied a
+verified address. Do not send. Verify the returned Gmail identifiers.
+Then sync that draft's thread and confirm it is not counted as sent.

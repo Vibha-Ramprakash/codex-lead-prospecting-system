@@ -1,0 +1,17 @@
+Verify the finished app against Section 13 of the guide.
+Run deterministic parser, persistence, cancellation and Gmail outcome tests
+against a disposable data directory and a fake test-only model runner.
+Never use fake outputs as a production fallback.
+
+Then run one real buyer/research/writer example with public or authorized
+inputs. With my authorization to create unsent drafts, create one Gmail
+draft and verify its actual ID and content. Do not send it.
+
+Check desktop and mobile layout, edits surviving navigation/reload,
+clipboard copying, audience assignments and demo/live switching.
+Distinguish code-tested behavior from provider-tested behavior.
+
+Provide startup instructions, dependencies, known limitations and recovery
+steps. Prepare a shareable source copy that excludes data/, runtime/,
+credentials, private inputs, mailbox IDs and generated email contents.
+Do not alter my working recording workspace while preparing the kit.

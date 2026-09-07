@@ -1,0 +1,18 @@
+Add the Prospect Researcher audience test from Section 9.
+A user who does not know their ICP can ask for two plausible groups.
+Use the business brief to propose A and B, each with a name,
+inclusion criteria and a reason to investigate.
+
+Make both groups editable before research. Save edits before the user
+navigates away or clicks Research both audiences. Research up to three
+fitting company/sites per group. Return fewer rather than force a fit.
+Keep evidence, source, date, unknowns and assignment per prospect.
+
+Store an experiment ID and preserve the group on each Gmail-linked
+prospect and outcome. Keep offer, channel and opening A constant.
+Reject opening B for contacts in this active audience experiment.
+
+Compare contacted count, detected replies and qualified conversations
+with denominators. Do not count unsent Gmail drafts as contacted.
+Keep small-sample results directional. In the reference version,
+Gmail links lock audience-plan edits: explain that in the interface.
