@@ -31,3 +31,7 @@ The labeled demo figures are illustrative. The actual Gmail workflow creates uns
 - `prompts/`: individual copy-paste prompts
 - `dashboard-source/`: clean source for local use
 - `SALES-four-skill-build-kit.zip`: full downloadable kit
+
+## Licence: free to use, not to resell
+
+This is free. Use the prompts, steps and files for your own work, including paid client and brand work. Please don't sell it, repackage it, or put it inside a paid product, course or template pack. Photos and videos of me are not for reuse. Details in [`LICENSE`](LICENSE). Want to use it inside something you sell? Message me on Instagram first: [@vibha.in.progress](https://instagram.com/vibha.in.progress)
